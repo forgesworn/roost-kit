@@ -16,8 +16,10 @@ consumers.
 
 ## Install
 
+It is not on npm yet. Install it pinned to a commit:
+
 ```bash
-npm install @forgesworn/roost-kit
+npm install 'git+https://github.com/forgesworn/roost-kit.git#<commit-sha>'
 ```
 
 ESM-only, Node 22 or newer.
