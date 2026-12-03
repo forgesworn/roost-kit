@@ -4,6 +4,8 @@ Nostr transport primitives for private circles: signer types, NIP-59 gift
 wrapping, relay fan-out, rotating inbox schedules, and a pre-signed offline
 outbox.
 
+**Needs:** Node.js 22+. Nostr relays chosen by the caller (it has no defaults) and Nostr keys. No money.
+
 This package was extracted from Flock for reuse by other ForgeSworn clients.
 It is framework-free and owns no storage, UI, environment configuration, relay
 defaults, or identity keys. Callers inject those concerns.
