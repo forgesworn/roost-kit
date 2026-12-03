@@ -14,10 +14,6 @@ ESM-only, Node.js 22+. Single entry point — no subpath exports.
 
 ## Install
 
-```bash
-npm install @forgesworn/roost-kit
-```
-
 Not yet published to npm. Until it is, pin an immutable Git commit:
 
 ```json
